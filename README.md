@@ -1,2 +1,2 @@
-# Winter-of-Nations
+# Winter of Nations
 A total conversion mod for the video game Hearts of Iron IV, set in the Iwaju Connected Universe starting in the year 1998. As of this time the projected countries that will be playable at release are the United States of America, the Conciliar Union of Socialist Republics (Voteland), the Revolutionary Nationalist Government of the Free Han Nation (China), the United Federation of Germany, and the Empire of Japan. 
